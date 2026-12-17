@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gmail-context-agent"
+version = "0.1.0"
+description = "Read-only, time-bounded Gmail context retrieval for an MCP agent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "google-api-python-client>=2.179,<3",
+  "google-auth-httplib2>=0.2,<1",
+  "google-auth-oauthlib>=1.2,<2",
+  "mcp>=1.20,<2",
+]
+
+[project.scripts]
+gmail-context-authorize = "gmail_context_agent.authorize:main"
+gmail-context-search = "gmail_context_agent.search:main"
+gmail-context-mcp = "gmail_context_agent.mcp_server:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
