@@ -13,6 +13,7 @@ credentials/
 token.json
 oauth-client.json
 *.json
+!.vscode/mcp.json
 *.pem
 *.key
 .credentials/

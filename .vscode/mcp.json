@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "gmail": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/gmail-context-mcp",
+      "env": {
+        "GMAIL_OAUTH_CLIENT_FILE": "${workspaceFolder}/secrets/client_secret.json",
+        "GMAIL_OAUTH_TOKEN_FILE": "${workspaceFolder}/secrets/token.json"
+      }
+    }
+  }
+}
