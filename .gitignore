@@ -16,3 +16,6 @@ oauth-client.json
 *.pem
 *.key
 .credentials/
+
+build/
+dist/
